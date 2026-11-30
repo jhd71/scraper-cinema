@@ -7,7 +7,7 @@
   },
   "date": "2026-11-30",
   "dateLabel": "Aujourd'hui",
-  "dateUpdate": "2026-11-30T02:22:23.550Z",
+  "dateUpdate": "2026-11-30T12:47:48.464Z",
   "films": [
     {
       "titre": "Mon beau-père, ma belle-fille et moi",
@@ -113,6 +113,16 @@
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/7c/2a/7c2a1b58e4e7ca30ea9816bb10d4b4ac.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/313150-butterfly-jam/"
+    },
+    {
+      "titre": "Moonrise Kingdom",
+      "genre": "Film",
+      "duree": "1h 34min",
+      "horaires": [
+        "14:15"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/medias/nmedia/18/88/64/21/20079610.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/187864-moonrise-kingdom/"
     }
   ]
 }
