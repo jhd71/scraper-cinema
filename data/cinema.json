@@ -5,18 +5,17 @@
     "adresse": "30 Quai Jules Chagot, 71300 Montceau-les-Mines",
     "url": "https://www.cinemacapitole-montceau.fr"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "dateLabel": "Aujourd'hui",
-  "dateUpdate": "2026-12-03T01:26:04.276Z",
+  "dateUpdate": "2026-12-04T03:48:10.340Z",
   "films": [
     {
       "titre": "Astérix - Le Royaume de Nubie",
       "genre": "Film",
       "duree": "1h 26min",
       "horaires": [
-        "14:15",
-        "16:20",
-        "18:30"
+        "19:10",
+        "20:45"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/313265-asterix-le-royaume-de-nubie/"
@@ -26,8 +25,8 @@
       "genre": "Film",
       "duree": "1h 30min",
       "horaires": [
-        "13:55",
-        "18:45"
+        "13:50",
+        "18:30"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/6b/d1/6bd13f369a26f94b8d556c14ace58657.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000038378-claude/"
@@ -37,9 +36,8 @@
       "genre": "Film",
       "duree": "1h 46min",
       "horaires": [
-        "13:55",
-        "16:10",
-        "18:15"
+        "18:30",
+        "21:00"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/312529-billie-a-la-croisee-des-mondes/"
@@ -49,8 +47,8 @@
       "genre": "Film",
       "duree": "1h 46min",
       "horaires": [
-        "15:40",
-        "20:50"
+        "15:35",
+        "21:15"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000016814-mon-beau-pere-ma-belle-fille-et-moi/"
@@ -60,18 +58,28 @@
       "genre": "Film",
       "duree": "1h 31min",
       "horaires": [
-        "13:50"
+        "19:25"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/316136-camembert/"
+    },
+    {
+      "titre": "Gabin",
+      "genre": "Film",
+      "duree": "1h 45min",
+      "horaires": [
+        "16:20"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/f4/f9/f4f9596241435673ee4b9e67ced5cbac.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/298873-gabin/"
     },
     {
       "titre": "Hunger Games : Lever de soleil sur la moisson",
       "genre": "Film",
       "duree": "2h 38min",
       "horaires": [
-        "20:20",
-        "15:50"
+        "15:35",
+        "20:20"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000004528-hunger-games-lever-de-soleil-sur-la-moisson/"
@@ -81,7 +89,8 @@
       "genre": "Film",
       "duree": "1h 27min",
       "horaires": [
-        "19:20"
+        "13:50",
+        "17:40"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/2f/ab/2fabb861ff01b7c43b24c0cdafb0931a.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000022995-jupiter/"
@@ -91,30 +100,30 @@
       "genre": "Film",
       "duree": "1h 26min",
       "horaires": [
-        "17:40"
+        "14:15"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/40/75/40755e7f3312dc2311b37a66bc94fe81.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000018671-malika/"
     },
     {
-      "titre": "Il faut brûler Maman",
+      "titre": "L'Affaire Marie-Claire",
       "genre": "Film",
-      "duree": "1h 21min",
+      "duree": "1h 42min",
       "horaires": [
-        "21:10"
+        "17:05"
       ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/1000039483-il-faut-bruler-maman/"
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/4a/3c/4a3cf95bb345d5d71bdc7acf3430323b.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/323550-laffaire-marie-claire/"
     },
     {
-      "titre": "Scrooge",
+      "titre": "Les Misérables",
       "genre": "Film",
-      "duree": "1h 56min",
+      "duree": "2h 56min",
       "horaires": [
-        "20:40"
+        "13:50"
       ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/1000034007-scrooge/"
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/5a/41/5a4186d62d534f2da65c2e9e8e822a34.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/326160-les-miserables/"
     }
   ]
 }
