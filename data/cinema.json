@@ -5,31 +5,16 @@
     "adresse": "30 Quai Jules Chagot, 71300 Montceau-les-Mines",
     "url": "https://www.cinemacapitole-montceau.fr"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "dateLabel": "Aujourd'hui",
-  "dateUpdate": "2026-12-06T23:48:52.833Z",
+  "dateUpdate": "2026-12-07T05:42:56.660Z",
   "films": [
-    {
-      "titre": "Astérix - Le Royaume de Nubie",
-      "genre": "Film",
-      "duree": "1h 26min",
-      "horaires": [
-        "10:30",
-        "14:40",
-        "16:40",
-        "18:30"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/313265-asterix-le-royaume-de-nubie/"
-    },
     {
       "titre": "Claude",
       "genre": "Film",
       "duree": "1h 30min",
       "horaires": [
-        "12:30",
-        "17:10",
-        "21:00"
+        "19:10"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/6b/d1/6bd13f369a26f94b8d556c14ace58657.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000038378-claude/"
@@ -39,10 +24,7 @@
       "genre": "Film",
       "duree": "1h 46min",
       "horaires": [
-        "10:20",
-        "12:20",
-        "14:55",
-        "17:15"
+        "18:40"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/312529-billie-a-la-croisee-des-mondes/"
@@ -52,22 +34,21 @@
       "genre": "Film",
       "duree": "1h 46min",
       "horaires": [
-        "14:30",
-        "20:45"
+        "16:20",
+        "21:00"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000016814-mon-beau-pere-ma-belle-fille-et-moi/"
     },
     {
-      "titre": "Camembert",
+      "titre": "Gabin",
       "genre": "Film",
-      "duree": "1h 31min",
+      "duree": "1h 45min",
       "horaires": [
-        "12:30",
-        "18:45"
+        "18:10"
       ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/316136-camembert/"
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/f4/f9/f4f9596241435673ee4b9e67ced5cbac.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/298873-gabin/"
     },
     {
       "titre": "Hunger Games : Lever de soleil sur la moisson",
@@ -75,28 +56,27 @@
       "duree": "2h 38min",
       "horaires": [
         "20:20",
-        "14:15"
+        "16:15"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000004528-hunger-games-lever-de-soleil-sur-la-moisson/"
     },
     {
-      "titre": "Jupiter",
+      "titre": "Malika",
       "genre": "Film",
-      "duree": "1h 27min",
+      "duree": "1h 26min",
       "horaires": [
-        "10:30",
-        "16:55"
+        "16:10"
       ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/2f/ab/2fabb861ff01b7c43b24c0cdafb0931a.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/1000022995-jupiter/"
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/40/75/40755e7f3312dc2311b37a66bc94fe81.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/1000018671-malika/"
     },
     {
       "titre": "15/18",
       "genre": "Film",
       "duree": "1h 44min",
       "horaires": [
-        "12:30"
+        "14:00"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/04/a4/04a4c539c199c806d48c2f2e4eaf6607.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000040172-1518/"
@@ -106,7 +86,7 @@
       "genre": "Film",
       "duree": "1h 21min",
       "horaires": [
-        "19:30"
+        "16:40"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000039483-il-faut-bruler-maman/"
@@ -116,70 +96,41 @@
       "genre": "Film",
       "duree": "1h 56min",
       "horaires": [
-        "21:10"
+        "20:55"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000034007-scrooge/"
     },
     {
-      "titre": "Kwibuka, se souvenir",
+      "titre": "L’Arabe",
       "genre": "Film",
-      "duree": "1h 32min",
+      "duree": "1h 46min",
       "horaires": [
-        "19:00"
+        "18:30"
       ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/0f/a5/0fa5c30f44f510ff6ed22a201a584a99.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/1000027255-kwibuka-se-souvenir/"
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/b4/c8/b4c8bf70fe2a7e6948468556bfe7b7f6.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/272218-larabe/"
     },
     {
-      "titre": "Wild Horse Nine",
+      "titre": "Moulin",
       "genre": "Film",
-      "duree": "1h 58min",
+      "duree": "2h 14min",
       "horaires": [
-        "10:15"
+        "13:45"
       ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/298024-wild-horse-nine/"
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/0f/7f/0f7fb216155bf7bcf7bb69d9e2f65310.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/1000020311-moulin/"
     },
     {
-      "titre": "Boogie Nights",
+      "titre": "Marie Madeleine",
       "genre": "Film",
-      "duree": "2h 33min",
+      "duree": "1h 44min",
       "horaires": [
-        "03:00"
+        "14:10",
+        "20:40"
       ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/85/ff/85fff1c18e9f7446e3a103d0b3acb590.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/16382-boogie-nights/"
-    },
-    {
-      "titre": "Dirty Dancing",
-      "genre": "Film",
-      "duree": "1h 40min",
-      "horaires": [
-        "03:20"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/pictures/17/08/04/11/57/494883.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/39225-dirty-dancing/"
-    },
-    {
-      "titre": "Taxi Driver",
-      "genre": "Film",
-      "duree": "1h 55min",
-      "horaires": [
-        "03:20"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/pictures/16/08/04/15/27/495536.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/308-taxi-driver/"
-    },
-    {
-      "titre": "Les Diables",
-      "genre": "Film",
-      "duree": "1h 54min",
-      "horaires": [
-        "03:20"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/0d/4f/0d4f80be79d8f26ce29017c0063fde0f.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/1841-les-diables/"
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/3c/93/3c933da5bda613a5d56df5eedc51278e.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/1000043220-marie-madeleine/"
     }
   ]
 }
