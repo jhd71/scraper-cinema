@@ -5,25 +5,39 @@
     "adresse": "30 Quai Jules Chagot, 71300 Montceau-les-Mines",
     "url": "https://www.cinemacapitole-montceau.fr"
   },
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "dateLabel": "Aujourd'hui",
-  "dateUpdate": "2026-12-08T21:03:26.647Z",
+  "dateUpdate": "2026-12-09T09:00:23.846Z",
   "films": [
     {
       "titre": "Changer l'eau des fleurs",
       "genre": "Film",
       "duree": "2h 18min",
       "horaires": [
-        "20:40"
+        "16:00",
+        "20:45"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000018371-changer-leau-des-fleurs/"
+    },
+    {
+      "titre": "Le Chat chapeauté",
+      "genre": "Film",
+      "duree": "1h 47min",
+      "horaires": [
+        "13:55",
+        "18:15"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/f6/50/f6509a9e13b24278f5961d06bbbbf393.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/204864-le-chat-chapeaute/"
     },
     {
       "titre": "Astérix - Le Royaume de Nubie",
       "genre": "Film",
       "duree": "1h 26min",
       "horaires": [
+        "14:00",
+        "16:20",
         "18:40"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
@@ -34,8 +48,7 @@
       "genre": "Film",
       "duree": "1h 30min",
       "horaires": [
-        "16:00",
-        "19:20"
+        "18:00"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/6b/d1/6bd13f369a26f94b8d556c14ace58657.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000038378-claude/"
@@ -45,31 +58,61 @@
       "genre": "Film",
       "duree": "1h 46min",
       "horaires": [
-        "18:10"
+        "13:50",
+        "16:10"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/312529-billie-a-la-croisee-des-mondes/"
+    },
+    {
+      "titre": "Demain je tombe amoureux",
+      "genre": "Film",
+      "duree": "1h 47min",
+      "horaires": [
+        "14:10"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/38/58/3858f877d88532b0c1a8da62e26b8b2c.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/1000004190-demain-je-tombe-amoureux/"
+    },
+    {
+      "titre": "Gruffalo, de père en fils",
+      "genre": "Film",
+      "duree": "0h 53min",
+      "horaires": [
+        "16:30"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/84/76/8476e2ac768c5221cd67cda165f5e31e.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/1000052290-gruffalo-de-pere-en-fils/"
     },
     {
       "titre": "Mon beau-père, ma belle-fille et moi",
       "genre": "Film",
       "duree": "1h 46min",
       "horaires": [
-        "21:10"
+        "21:00"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000016814-mon-beau-pere-ma-belle-fille-et-moi/"
     },
     {
-      "titre": "Camembert",
+      "titre": "Paper Tiger",
       "genre": "Film",
-      "duree": "1h 31min",
+      "duree": "1h 54min",
       "horaires": [
-        "16:00",
-        "21:15"
+        "18:40"
       ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/316136-camembert/"
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/1000014559-paper-tiger/"
+    },
+    {
+      "titre": "Un bon petit soldat",
+      "genre": "Film",
+      "duree": "1h 42min",
+      "horaires": [
+        "20:30"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/e8/48/e848a27240bab4b74850de107f5fd010.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/1000027620-un-bon-petit-soldat/"
     },
     {
       "titre": "Hunger Games : Lever de soleil sur la moisson",
@@ -80,56 +123,6 @@
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000004528-hunger-games-lever-de-soleil-sur-la-moisson/"
-    },
-    {
-      "titre": "Jupiter",
-      "genre": "Film",
-      "duree": "1h 27min",
-      "horaires": [
-        "19:30"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/2f/ab/2fabb861ff01b7c43b24c0cdafb0931a.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/1000022995-jupiter/"
-    },
-    {
-      "titre": "Malika",
-      "genre": "Film",
-      "duree": "1h 26min",
-      "horaires": [
-        "17:45"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/40/75/40755e7f3312dc2311b37a66bc94fe81.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/1000018671-malika/"
-    },
-    {
-      "titre": "15/18",
-      "genre": "Film",
-      "duree": "1h 44min",
-      "horaires": [
-        "16:15"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/04/a4/04a4c539c199c806d48c2f2e4eaf6607.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/1000040172-1518/"
-    },
-    {
-      "titre": "Il faut brûler Maman",
-      "genre": "Film",
-      "duree": "1h 21min",
-      "horaires": [
-        "17:45"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/1000039483-il-faut-bruler-maman/"
-    },
-    {
-      "titre": "L'Affaire Marie-Claire",
-      "genre": "Film",
-      "duree": "1h 42min",
-      "horaires": [
-        "16:00"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/4a/3c/4a3cf95bb345d5d71bdc7acf3430323b.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/323550-laffaire-marie-claire/"
     }
   ]
 }
