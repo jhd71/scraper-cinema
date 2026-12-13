@@ -5,17 +5,28 @@
     "adresse": "30 Quai Jules Chagot, 71300 Montceau-les-Mines",
     "url": "https://www.cinemacapitole-montceau.fr"
   },
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "dateLabel": "Aujourd'hui",
-  "dateUpdate": "2026-12-12T17:37:19.086Z",
+  "dateUpdate": "2026-12-13T07:14:47.455Z",
   "films": [
+    {
+      "titre": "Le lac des cygnes (Opéra de Paris)",
+      "genre": "Film",
+      "duree": "2h 20min",
+      "horaires": [
+        "16:00"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/a2/32/a2323739cd38d060e85a85646eef1359.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/1000046257-le-lac-des-cygnes-opera-de-paris/"
+    },
     {
       "titre": "Changer l'eau des fleurs",
       "genre": "Film",
       "duree": "2h 18min",
       "horaires": [
-        "16:00",
-        "20:45"
+        "13:55",
+        "16:40",
+        "20:55"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000018371-changer-leau-des-fleurs/"
@@ -25,8 +36,8 @@
       "genre": "Film",
       "duree": "1h 47min",
       "horaires": [
-        "14:10",
-        "18:30"
+        "10:55",
+        "13:45"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/f6/50/f6509a9e13b24278f5961d06bbbbf393.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/204864-le-chat-chapeaute/"
@@ -36,10 +47,10 @@
       "genre": "Film",
       "duree": "1h 26min",
       "horaires": [
-        "14:00",
-        "16:30",
-        "18:45",
-        "21:00"
+        "10:15",
+        "12:30",
+        "16:55",
+        "18:45"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/313265-asterix-le-royaume-de-nubie/"
@@ -49,8 +60,8 @@
       "genre": "Film",
       "duree": "1h 30min",
       "horaires": [
-        "14:10",
-        "18:20"
+        "14:30",
+        "18:30"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/6b/d1/6bd13f369a26f94b8d556c14ace58657.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000038378-claude/"
@@ -60,8 +71,9 @@
       "genre": "Film",
       "duree": "1h 46min",
       "horaires": [
-        "13:50",
-        "18:15"
+        "10:20",
+        "14:20",
+        "18:40"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/312529-billie-a-la-croisee-des-mondes/"
@@ -71,17 +83,28 @@
       "genre": "Film",
       "duree": "1h 47min",
       "horaires": [
-        "16:10"
+        "10:20",
+        "16:20"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/38/58/3858f877d88532b0c1a8da62e26b8b2c.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000004190-demain-je-tombe-amoureux/"
+    },
+    {
+      "titre": "Mon beau-père, ma belle-fille et moi",
+      "genre": "Film",
+      "duree": "1h 46min",
+      "horaires": [
+        "20:40"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/1000016814-mon-beau-pere-ma-belle-fille-et-moi/"
     },
     {
       "titre": "Paper Tiger",
       "genre": "Film",
       "duree": "1h 54min",
       "horaires": [
-        "20:30"
+        "20:50"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000014559-paper-tiger/"
@@ -91,7 +114,7 @@
       "genre": "Film",
       "duree": "1h 42min",
       "horaires": [
-        "16:10"
+        "12:25"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/e8/48/e848a27240bab4b74850de107f5fd010.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000027620-un-bon-petit-soldat/"
@@ -105,6 +128,26 @@
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000004528-hunger-games-lever-de-soleil-sur-la-moisson/"
+    },
+    {
+      "titre": "Jupiter",
+      "genre": "Film",
+      "duree": "1h 27min",
+      "horaires": [
+        "12:00"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/2f/ab/2fabb861ff01b7c43b24c0cdafb0931a.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/1000022995-jupiter/"
+    },
+    {
+      "titre": "Il faut brûler Maman",
+      "genre": "Film",
+      "duree": "1h 21min",
+      "horaires": [
+        "19:10"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/1000039483-il-faut-bruler-maman/"
     }
   ]
 }
