@@ -5,9 +5,9 @@
     "adresse": "30 Quai Jules Chagot, 71300 Montceau-les-Mines",
     "url": "https://www.cinemacapitole-montceau.fr"
   },
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "dateLabel": "Aujourd'hui",
-  "dateUpdate": "2026-12-19T23:40:59.348Z",
+  "dateUpdate": "2026-12-20T03:12:17.781Z",
   "films": [
     {
       "titre": "Avengers: Doomsday",
@@ -38,9 +38,9 @@
       "genre": "Film",
       "duree": "2h 18min",
       "horaires": [
-        "15:45",
-        "18:20",
-        "20:55"
+        "13:50",
+        "16:20",
+        "18:50"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000018371-changer-leau-des-fleurs/"
@@ -50,7 +50,8 @@
       "genre": "Film",
       "duree": "1h 47min",
       "horaires": [
-        "13:45"
+        "11:50",
+        "16:30"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/f6/50/f6509a9e13b24278f5961d06bbbbf393.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/204864-le-chat-chapeaute/"
@@ -60,8 +61,8 @@
       "genre": "Film",
       "duree": "1h 26min",
       "horaires": [
-        "13:55",
-        "19:20"
+        "10:10",
+        "18:50"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/313265-asterix-le-royaume-de-nubie/"
@@ -71,21 +72,71 @@
       "genre": "Film",
       "duree": "1h 46min",
       "horaires": [
-        "17:10",
-        "21:10"
+        "14:10",
+        "20:50"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/312529-billie-a-la-croisee-des-mondes/"
     },
     {
-      "titre": "Gruffalo, de père en fils",
+      "titre": "Demain je tombe amoureux",
       "genre": "Film",
-      "duree": "0h 53min",
+      "duree": "1h 47min",
       "horaires": [
-        "16:00"
+        "11:40"
       ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/84/76/8476e2ac768c5221cd67cda165f5e31e.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/1000052290-gruffalo-de-pere-en-fils/"
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/38/58/3858f877d88532b0c1a8da62e26b8b2c.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/1000004190-demain-je-tombe-amoureux/"
+    },
+    {
+      "titre": "Le Noël d'Ernest et Célestine",
+      "genre": "Film",
+      "duree": "1h 11min",
+      "horaires": [
+        "10:10"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/1000041096-le-noel-dernest-et-celestine/"
+    },
+    {
+      "titre": "Paper Tiger",
+      "genre": "Film",
+      "duree": "1h 54min",
+      "horaires": [
+        "21:15"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/1000014559-paper-tiger/"
+    },
+    {
+      "titre": "Un bon petit soldat",
+      "genre": "Film",
+      "duree": "1h 42min",
+      "horaires": [
+        "12:00"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/e8/48/e848a27240bab4b74850de107f5fd010.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/1000027620-un-bon-petit-soldat/"
+    },
+    {
+      "titre": "Hunger Games : Lever de soleil sur la moisson",
+      "genre": "Film",
+      "duree": "2h 38min",
+      "horaires": [
+        "10:30"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/1000004528-hunger-games-lever-de-soleil-sur-la-moisson/"
+    },
+    {
+      "titre": "Le Mécano de la Générale",
+      "genre": "Film",
+      "duree": "1h 29min",
+      "horaires": [
+        "10:15"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/pictures/17/05/19/16/07/057072.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/108016-le-mecano-de-la-generale/"
     }
   ]
 }
