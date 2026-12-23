@@ -7,14 +7,26 @@
   },
   "date": "2026-12-23",
   "dateLabel": "Aujourd'hui",
-  "dateUpdate": "2026-12-23T00:56:38.054Z",
+  "dateUpdate": "2026-12-23T09:27:23.687Z",
   "films": [
+    {
+      "titre": "Jumanji : Bienvenue dans notre monde",
+      "genre": "Film",
+      "duree": "2h 1min",
+      "horaires": [
+        "16:30",
+        "21:00"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/274111-jumanji-bienvenue-dans-notre-monde/"
+    },
     {
       "titre": "Avengers: Doomsday",
       "genre": "Film",
       "duree": "2h 31min",
       "horaires": [
-        "20:15"
+        "13:45",
+        "20:40"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/269068-avengers-doomsday/"
@@ -24,6 +36,7 @@
       "genre": "Film",
       "duree": "2h 31min",
       "horaires": [
+        "14:00",
         "20:30"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
@@ -34,8 +47,8 @@
       "genre": "Film",
       "duree": "2h 18min",
       "horaires": [
-        "14:00",
-        "20:40"
+        "13:55",
+        "18:00"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000018371-changer-leau-des-fleurs/"
@@ -45,19 +58,27 @@
       "genre": "Film",
       "duree": "1h 47min",
       "horaires": [
-        "13:55"
+        "14:00"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/f6/50/f6509a9e13b24278f5961d06bbbbf393.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/204864-le-chat-chapeaute/"
+    },
+    {
+      "titre": "Mariage au goût d'orange",
+      "genre": "Film",
+      "duree": "1h 55min",
+      "horaires": [
+        "18:30"
+      ],
+      "affiche": "https://all.web.img.acsta.net/r_250_x/img/1b/50/1b50049fc981113046fe9dc7c9aaa209.jpg",
+      "lien": "https://www.cinemacapitole-montceau.fr/films/1000033622-mariage-au-gout-dorange/"
     },
     {
       "titre": "Astérix - Le Royaume de Nubie",
       "genre": "Film",
       "duree": "1h 26min",
       "horaires": [
-        "16:10",
-        "18:30",
-        "20:50"
+        "16:45"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/313265-asterix-le-royaume-de-nubie/"
@@ -67,7 +88,7 @@
       "genre": "Film",
       "duree": "1h 30min",
       "horaires": [
-        "16:20"
+        "16:10"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/6b/d1/6bd13f369a26f94b8d556c14ace58657.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000038378-claude/"
@@ -77,7 +98,7 @@
       "genre": "Film",
       "duree": "1h 19min",
       "horaires": [
-        "14:15"
+        "18:50"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/f8/25/f825b352d6167e959bf9e1ff5c54f681.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000044336-mon-fils-president/"
@@ -87,8 +108,7 @@
       "genre": "Film",
       "duree": "1h 46min",
       "horaires": [
-        "13:50",
-        "18:00"
+        "18:40"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/e1/e2/e1e26762a29dabe9fec6d1bf189bb4fa.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/312529-billie-a-la-croisee-des-mondes/"
@@ -98,37 +118,17 @@
       "genre": "Film",
       "duree": "1h 11min",
       "horaires": [
-        "16:45"
+        "16:55"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/bb/1e/bb1e2999f5a2305fa567bb78eb90bfdc.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000041096-le-noel-dernest-et-celestine/"
-    },
-    {
-      "titre": "Mon beau-père, ma belle-fille et moi",
-      "genre": "Film",
-      "duree": "1h 46min",
-      "horaires": [
-        "18:30"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/1000016814-mon-beau-pere-ma-belle-fille-et-moi/"
-    },
-    {
-      "titre": "Paper Tiger",
-      "genre": "Film",
-      "duree": "1h 54min",
-      "horaires": [
-        "18:20"
-      ],
-      "affiche": "https://all.web.img.acsta.net/r_250_x/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
-      "lien": "https://www.cinemacapitole-montceau.fr/films/1000014559-paper-tiger/"
     },
     {
       "titre": "Un bon petit soldat",
       "genre": "Film",
       "duree": "1h 42min",
       "horaires": [
-        "16:20"
+        "20:55"
       ],
       "affiche": "https://all.web.img.acsta.net/r_250_x/img/e8/48/e848a27240bab4b74850de107f5fd010.jpg",
       "lien": "https://www.cinemacapitole-montceau.fr/films/1000027620-un-bon-petit-soldat/"
